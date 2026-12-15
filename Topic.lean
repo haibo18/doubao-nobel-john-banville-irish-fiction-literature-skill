@@ -26,8 +26,8 @@ def candidateStatement : Prop := True
 
 --
 -- Open question (literary archive, not a proved theorem): can Banville's
--- dense, Nabokovian, Nabokovian, poem-like prose, his Revolutions scientific
--- trilogy (Doctor Copernicus 1976, Kepler 1981, The Newton Letter 1982), the
+-- dense, Nabokovian, poem-like prose, his Revolutions scientific trilogy
+-- (Doctor Copernicus 1976, Kepler 1981, The Newton Letter 1982), the
 -- Frames trilogy (The Book of Evidence 1989, Ghosts 1990, Athena 1995) and
 -- The Sea (2005 Booker Prize) be read as a sustained poetics that fuses
 -- prose and poetry into a new formal register, and how does this style
